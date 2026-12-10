@@ -3,7 +3,7 @@
  "package": "chia_base",
  "version": "1.0.0",
  "title": "مكتبة chia_base للغة APL",
- "description": "مكتبة chia_base للغة APL. كلمات عربية للغة APL تلف حزمة chia_base.",
+ "description": "أنواع وأدوات مشتركة لشبكة Chia بأسماء عربية: تدفقات البايتات وتحليلها والأحجام الثابتة.",
  "entry": "chia_base_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
